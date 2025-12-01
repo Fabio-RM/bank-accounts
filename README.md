@@ -37,6 +37,7 @@ A classe Factory centraliza a criação de Account e Transaction, garantindo con
    - Sacar valores (comando: sacar)
    - Consultar saldo (comando: saldo)
    - Gerar extrato a partir de uma certa data (comando: extrato)
+   - Excluir conta (comando: fechar)
 3. Toda mudança no sistema dispara eventos para a View, que imprime automaticamente o resultado.
 
 ### 3. Observações
